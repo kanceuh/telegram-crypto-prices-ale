@@ -1,0 +1,9 @@
+# Changelog
+
+All notable changes to this bot project are recorded here.
+
+## 2026-03-06 16:52:42. UTC
+- Request: Build a Telegram crypto price + alerts bot: - Watchlist: add/remove coins and list watchlist. - Price lookup: /price <symbol> (returns price + 24h change). - Alerts: set above/below alerts per coin; list and remove aler…
+- Summary: Created a new Telegram (grammY) crypto prices bot with MongoDB-backed watchlists and alerts, plus an in-process background poller that checks active alerts and sends notifications. Implemented /start, /help, /price, wat…
+- Files: .env.sample, DOCS.md, package.json, src/bot.js, src/commands/alerts.js, src/commands/help.js, src/commands/loader.js, src/commands/price.js, src/commands/start.js, src/commands/watchlist.js, src/features/alertFlow.js, src/features/poller.js, src/index.js, src…
+

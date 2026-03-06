@@ -1,0 +1,42 @@
+[
+  {
+    "name": "alert_add",
+    "file": "src/commands/alerts.js"
+  },
+  {
+    "name": "alert_remove",
+    "file": "src/commands/alerts.js"
+  },
+  {
+    "name": "alert_remove_coin",
+    "file": "src/commands/alerts.js"
+  },
+  {
+    "name": "alerts",
+    "file": "src/commands/alerts.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "price",
+    "file": "src/commands/price.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  },
+  {
+    "name": "watchlist",
+    "file": "src/commands/watchlist.js"
+  },
+  {
+    "name": "watchlist_add",
+    "file": "src/commands/watchlist.js"
+  },
+  {
+    "name": "watchlist_remove",
+    "file": "src/commands/watchlist.js"
+  }
+]
